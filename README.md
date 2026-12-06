@@ -31,7 +31,7 @@ The portfolio uses **Advanced National Integrated Healthcare Group (ANIHG)** as 
 
 Healthcare organizations adopting artificial intelligence face interconnected strategic, clinical, operational, technological, ethical, and regulatory challenges that require coordinated enterprise governance.
 
-| Enterprise Challenge | Governance Response |
+|Enterprise Challenge |Governance Response |
 |---|---|
 | Fragmented AI adoption | Enterprise-wide governance coordination and accountability |
 | Patient safety and clinical risk | Risk-proportionate clinical validation, oversight, and surveillance |
@@ -66,7 +66,7 @@ The enterprise AI governance architecture is designed to:
 
 The portfolio is structured around four integrated governance instruments establishing the enterprise mandate, mandatory governance requirements, risk management arrangements, and responsible AI use boundaries.
 
-| ID | Governance Deliverable | Strategic Purpose |
+|ID |Governance Deliverable |Strategic Purpose |
 |---|---|---|
 | AG-01 | Enterprise AI Governance Charter | Establishes the enterprise governance mandate, executive accountability, decision rights, delegated authority, and oversight arrangements. |
 | AG-02 | Enterprise AI Governance Policy | Establishes mandatory AI lifecycle governance, system ownership, clinical and technical assurance, third-party oversight, and deployment authorization requirements. |
@@ -81,7 +81,7 @@ The Enterprise AI Governance Charter establishes the overarching governance mand
 
 The governance architecture applies proportionate oversight according to AI system impact, intended purpose, autonomy, and potential harm.
 
-| Impact Classification | Governance Authority | Governance Requirements |
+|Impact Classification |Governance Authority |Governance Requirements |
 |---|---|---|
 | Low Impact | Authorized AI System Owner | Inventory registration, documented classification, applicable data and privacy checks, and baseline operational controls |
 | Moderate Impact | Authorized AI System Owner following EAIGO review and relevant specialist approval | Formal risk assessment, proportionate validation, applicable third-party due diligence, documented controls, and monitoring |
@@ -94,7 +94,7 @@ Individual risk scoring determines risk severity, treatment priorities, escalati
 
 Legally prohibited AI practices shall not be authorized. AI systems presenting unacceptable residual risks shall not be deployed or permitted to continue operating.
 
-Applicable regulatory classifications shall be assessed separately from internal enterprise impact classifications.
+Assess applicable regulatory classifications separately from internal enterprise impact classifications.
 
 ---
 
@@ -126,7 +126,7 @@ Patient welfare and clinical safety remain fundamental governance priorities.
 
 The governance architecture establishes clearly defined responsibilities for operational ownership, enterprise risk oversight, and independent assurance.
 
-| Governance Line | Primary Responsibility | Representative Functions |
+|Governance Line |Primary Responsibility |Representative Functions |
 |---|---|---|
 | First Line | Operational ownership, lifecycle execution, and day-to-day risk management | AI System Owners, Clinical Owners, Business Owners, Technical and Model Owners |
 | Second Line | Governance oversight, standards setting, specialist challenge, risk monitoring, and compliance oversight | Enterprise AI & Information Governance Office (EAIGO), Clinical Governance, Risk, Legal, Compliance, Privacy, and Information Security oversight functions |
@@ -144,7 +144,7 @@ Ultimate governance oversight remains with the Board of Directors, supported by 
 
 The enterprise AI governance architecture is informed by internationally recognized standards, risk management frameworks, ethical principles, and regulatory references.
 
-| Reference Instrument | Governance Application |
+|Reference Instrument |Governance Application |
 |---|---|
 | ISO/IEC 42001:2023 | AI management systems, organizational leadership, enterprise governance, accountability, and continual improvement |
 | ISO/IEC 23894:2023 | AI-specific risk management and lifecycle risk considerations |
@@ -176,7 +176,7 @@ Reference to these instruments does not constitute a claim of formal certificati
 
 ## 8. EXPECTED ENTERPRISE VALUE
 
-| Value Dimension | Intended Organizational Benefit |
+|Value Dimension |Intended Organizational Benefit |
 |---|---|
 | Strategic Value | Alignment of AI initiatives with enterprise strategy and healthcare priorities |
 | Clinical Value | Stronger patient safety, clinical oversight, and evidence-based assurance |
@@ -216,7 +216,7 @@ These represent intended governance benefits rather than measured organizational
 
 This repository integrates enterprise AI governance documentation, Google Colab-based authoring, Git version control, and professional portfolio publication.
 
-| Repository Component | Purpose |
+|Repository Component |Purpose |
 |---|---|
 | README.md | Executive overview, strategic context, governance architecture, and portfolio documentation |
 | Google Colab Notebook | Integrated enterprise AI governance documentation and version-controlled authoring |
@@ -232,6 +232,7 @@ The initial portfolio release of each finalized governance document is designate
 ---
 
 11. AUTHOR
+    
 ### Dr. Samuel Israel, MD, CSPO
 
 **Healthcare AI Strategist | Enterprise AI Governance & Responsible AI | Digital Health Transformation**
